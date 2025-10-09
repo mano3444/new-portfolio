@@ -5,7 +5,7 @@ import About from './components/about/about.jsx'
 import Services from './components/services/services.jsx'
 import Mywork from './components/mywork/mywork.jsx'
 import Contact from './components/contact/contact.jsx'
-import Footer from './components/Footer/Footer.jsx'
+import Footer from './components/footer/footer.jsx'
 
 
 const App = () => {
